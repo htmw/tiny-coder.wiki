@@ -57,7 +57,7 @@ We want to provide a digital health and wellness web application designed to hel
 </li>
 
 
-*
+
 
 <h2>CS691 - Fall 2022 Deliverables</h2>
 
