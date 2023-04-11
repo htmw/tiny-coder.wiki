@@ -64,14 +64,16 @@ We want to provide a digital health and wellness web application designed to hel
 <p>Sprint 2 Presentation</p>
 <li>
 <a href="https://www.youtube.com/watch?v=MFcFboDFfes" rel="nofollow">Watch Deliverable 2 Presentation Video</a>
-<br>  <a id="user-content-raw-url" href="https://github.com/sathwikMudenti/Project_images/blob/main/Promoting%20Healthy%20Eating%20PPT%20.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br>  <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/sprint2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br>  <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/sprint2.pdf">Download Deliverable 2 Presentation Slides as Pdf</a>
 </li>
 
 
 <p>Sprint 3 Presentation</p>
 <li>
 <a href="https://www.youtube.com/watch?v=MFcFboDFfes" rel="nofollow">Watch Deliverable 3 Presentation Video</a>
-<br><a id="user-content-raw-url" href="https://github.com/sathwikMudenti/Project_images/blob/main/Promoting%20Healthy%20Eating%20PPT.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br><a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/sprint3.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br><a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/sprint3.pdf">Download Deliverable 3 Presentation Slides as Pdf</a>
 </li>
 
 
