@@ -82,7 +82,7 @@ We want to provide a digital health and wellness web application designed to hel
 </li>
 
 
-*
+
 <h2>CS692 - Spring 2023 Deliverables</h2>
 
 <p>Sprint 5 Presentation</p>
