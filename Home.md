@@ -56,6 +56,11 @@ We want to provide a digital health and wellness web application designed to hel
 <a href="https://github.com/DhariniMansi/CS691/blob/main/TEAM%202%20TECH%20PAPER.docx" rel="nofollow">Technical Paper</a>
 </li>
 
+<h2>video preview<h2>
+<li>
+<a href="https://www.youtube.com/watch?v=-zRHcbVFYFY" rel="nofollow">video preview</a>
+</li>
+
 
 
 
