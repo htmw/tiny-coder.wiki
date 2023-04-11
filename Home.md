@@ -79,8 +79,8 @@ We want to provide a digital health and wellness web application designed to hel
 
 <p>Sprint 4 Presentation</p>
 <li>
-<a href="https://github.com/sathwik4/sathwik/blob/main/Promoting%20Healthy%20(1).pptx">Watch Deliverable 4 Presentation PDF</a>
-<br> <a id="user-content-raw-url" href="https://github.com/sathwik4/sathwik/blob/main/Promoting%20Healthy%20(1).pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
+<a href="https://github.com/htmw/tiny-coder/blob/main/Promoting%20Healthy%20(1)%20(2).pptx">Watch Deliverable 4 Presentation PDF</a>
+<br> <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/Promoting%20Healthy%20(1)%20(2).pdf">Download Deliverable 4 Presentation Slides as Pdf</a>
 </li>
 
 
