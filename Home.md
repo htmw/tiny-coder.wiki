@@ -45,11 +45,10 @@ We want to provide a digital health and wellness web application designed to hel
   </tr>
 </tbody></table>
 <h2>Personas</h2>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/prr1.png">Persona1</a>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/prr2.png">Persona2</a>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/prr3.png">Persona3</a>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/prr4.png">Persona4</a>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/prr5.png">Persona5</a>
+<br>  <a href="https://github.com/htmw/tiny-coder/blob/main/images/persona1.jpg">Persona1</a>
+<br>  <a href="https://github.com/htmw/tiny-coder/blob/main/images/persona2.jpg">Persona2</a>
+<br>  <a href="https://github.com/htmw/tiny-coder/blob/main/images/persona3.jpg">Persona3</a>
+<br>  <a href="https://github.com/htmw/tiny-coder/blob/main/images/persona4.jpg">Persona4</a>
 
 <h2>Technical paper<h2>
 <li>
