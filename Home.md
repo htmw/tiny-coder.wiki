@@ -53,7 +53,7 @@ We want to provide a digital health and wellness web application designed to hel
 
 <h2>Technical paper<h2>
 <li>
-<a href="https://github.com/DhariniMansi/CS691/blob/main/TEAM%202%20TECH%20PAPER.docx" rel="nofollow">Technical Paper</a>
+<a href="https://github.com/htmw/tiny-coder/blob/main/images/TEAM%202%20TECH%20PAPER%20(2).docx" rel="nofollow">Technical Paper</a>
 </li>
 
 <h2>video preview<h2>
