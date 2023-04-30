@@ -68,23 +68,23 @@ We want to provide a digital health and wellness web application designed to hel
 <p>Sprint 2 Presentation</p>
 <li>
 <a href="https://www.youtube.com/watch?v=MFcFboDFfes" rel="nofollow">Watch Deliverable 2 Presentation Video</a>
-<br>  <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/sprint2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br>  <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/sprint2.pdf">Download Deliverable 2 Presentation Slides as Pdf</a>
+<br>  <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/projectdocs/sprint2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br>  <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/projectdocs/sprint2.pdf">Download Deliverable 2 Presentation Slides as Pdf</a>
 </li>
 
 
 <p>Sprint 3 Presentation</p>
 <li>
 <a href="https://www.youtube.com/watch?v=MFcFboDFfes" rel="nofollow">Watch Deliverable 3 Presentation Video</a>
-<br><a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/sprint3.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-<br><a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/sprint3.pdf">Download Deliverable 3 Presentation Slides as Pdf</a>
+<br><a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/projectdocs/sprint3.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br><a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/projectdocs/sprint3.pdf">Download Deliverable 3 Presentation Slides as Pdf</a>
 </li>
 
 
 <p>Sprint 4 Presentation</p>
 <li>
-<a href="https://github.com/htmw/tiny-coder/blob/main/Promoting%20Healthy%20(1)%20(2).pptx">Watch Deliverable 4 Presentation PDF</a>
-<br> <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/Promoting%20Healthy%20(1)%20(2).pdf">Download Deliverable 4 Presentation Slides as Pdf</a>
+<br> <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/projectdocs/sprint4.pptx">Download Deliverable 4 Presentation Slides as PPT</a>
+<br> <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/projectdocs/sprint4.pdf">Download Deliverable 4 Presentation Slides as Pdf</a>
 </li>
 
 
@@ -94,20 +94,20 @@ We want to provide a digital health and wellness web application designed to hel
 <p>Sprint 5 Presentation</p>
 <li>
 <a href="https://youtu.be/jEF86OeBY9o">Watch Deliverable 5 Presentation Video</a>
-<br> <a href="https://github.com/htmw/tiny-coder/blob/main/deliverable5.pptx">View Deliverable 5 Presentation Slides as Powerpoint</a>
-<br> <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/deliverable5.pdf">Download Deliverable 5 Presentation Slides as PDF</a>
+<br> <a href="https://github.com/htmw/tiny-coder/blob/main/projectdocs/Sprint5.pptx">View Deliverable 5 Presentation Slides as Powerpoint</a>
+<br> <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/projectdocs/Sprint5.pdf">Download Deliverable 5 Presentation Slides as PDF</a>
 </li>
 
 <p>Sprint 6 Presentation</p>
 <li>
 <a href="https://www.youtube.com/watch?v=VMtXZYCqecQ">Watch Deliverable 6 Presentation Video</a>
-<br> <a href="https://github.com/htmw/tiny-coder/blob/main/Sprint6%20(1).pptx">View Deliverable 6 Presentation Slides as Powerpoint</a>
-<br> <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/Sprint6%20(2).pdf">Download Deliverable 6 Presentation Slides as PDF</a>
+<br> <a href="https://github.com/htmw/tiny-coder/blob/main/projectdocs/Sprint6.pptx">View Deliverable 6 Presentation Slides as Powerpoint</a>
+<br> <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/projectdocs/Sprint6.pdf">Download Deliverable 6 Presentation Slides as PDF</a>
 </li>
 
 <p>Sprint 7 Presentation</p>
 <li>
 <a href="https://www.youtube.com/watch?v=cVNbxw5cWFs">Watch Deliverable 7 Presentation Video</a>
-<br> <a href="https://github.com/htmw/tiny-coder/blob/main/Deliverable%207%20(1).pptx">View Deliverable 7 Presentation Slides as Powerpoint</a>
-<br> <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/Deliverable%207%20(1).pdf">Download Deliverable 7 Presentation Slides as PDF</a>
+<br> <a href="https://github.com/htmw/tiny-coder/blob/main/projectdocs/Sprint7.pptx">View Deliverable 7 Presentation Slides as Powerpoint</a>
+<br> <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/projectdocs/Sprint7.pdf">Download Deliverable 7 Presentation Slides as PDF</a>
 </li>
