@@ -1,3 +1,13 @@
+<table border="0" cellspacing="0" cellpadding="0" role="table">
+    <tbody><tr>
+      <td align="center" valign="center">
+  <img src="https://github.com/htmw/tiny-coder/blob/main/images/landingpage.jpg" width="480">
+      <td align="center" valign="center">
+  
+  
+    </tr>
+  </tbody></table>
+
 <h1 align="left">Project description</h1>
 <p>
 We want to provide a digital health and wellness web application designed to help users shed the pounds and get active, Nutrition Tracker, Water Tracker, Workout and Weight Tracker. Operating from a freemium model, the platform offers users the opportunity to monitor and track their daily calorie intake, get personalized advice from a team of professionally qualified nutritionists and fitness experts and suggest proper diet flow to the user. Using deep learning techniques, we are trying to implement all these features into our application.
