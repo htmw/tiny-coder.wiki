@@ -45,6 +45,36 @@ We want to provide a digital health and wellness web application designed to hel
 <h1 align="left">Project Design</h1>
 <p>Promoting healthy eating and balanced diet is a web-application .Front end of the application is developed using React and backend of the application is developed using nodeJs and ExpressJs. MongoDb is used as database for this project.</p>
 
+
+<h1 align="left">Front End Design</h1>
+<table border="0" cellspacing="0" cellpadding="0" role="table">
+  <tbody><tr>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/tiny-coder/blob/main/images/home1.png" width="250"><br>Sathwik Mudenti (<a href="mailto:sm61647n@pace.edu">sm61647n@pace.edu</a>)</td>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/tiny-coder/blob/main/images/coaches.png" width="250"><br>Brundha Reddy(<a href="mailto:Bs49506n@pace.edu">Bs49506n@pace.edu</a>)</td>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/tiny-coder/blob/main/images/experts.png" width="250"><br>Naresh Babu Chinta(<a href="mailto:nc04076@pace.edu">nc04076@pace.edu</a>)</td>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/tiny-coder/blob/main/images/calories.png" width="250"><br>Naresh Babu Chinta(<a href="mailto:nc04076@pace.edu">nc04076@pace.edu</a>)</td>
+  </tr>
+  <tr>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/tiny-coder/blob/main/images/login.png" width="250"><br>Maanasa Dharini<br>(<a href="mailto:md77225@pace.edu">md77225@pace.edu</a>)</td>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/tiny-coder/blob/main/images/recipes.png" width="250"><br>Varun Reddy(<a href="mailto:vd18391n@pace.edu">vd18391n@pace.edu</a>)</td>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/tiny-coder/blob/main/images/contact.png" width="250"><br>Varun Reddy(<a href="mailto:vd18391n@pace.edu">vd18391n@pace.edu</a>)</td>
+<td align="center" valign="center">
+
+
+  </tr>
+<tr>
+   
+</tbody></table>
+
+
+
 <h1 align="left">Technologies and tools</h1>
 <table border="0" cellspacing="0" cellpadding="0" role="table">
   <tbody><tr>
