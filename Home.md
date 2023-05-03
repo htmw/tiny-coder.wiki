@@ -66,6 +66,9 @@ We want to provide a digital health and wellness web application designed to hel
     <td align="center" valign="center">
 <img src="https://github.com/htmw/tiny-coder/blob/main/images/contact.png" width="250"><br>Contact page</td>
 <td align="center" valign="center">
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/tiny-coder/blob/main/images/membership.png" width="250"><br>Membership page</td>
+<td align="center" valign="center">
 
 
   </tr>
