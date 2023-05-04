@@ -2,7 +2,7 @@
     <tbody><tr>
       <td align="center" valign="center">
   <img src="https://github.com/htmw/tiny-coder/blob/main/images/landingpage.png" width="1000">
-      <td align="center" valign="center">
+       </td>
   
   
    
