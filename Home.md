@@ -28,8 +28,6 @@ We want to provide a digital health and wellness web application designed to hel
     <td align="center" valign="center">
 <img src="https://github.com/htmw/tiny-coder/blob/main/images/sathwik.jpg" width="250"><br>Sathwik Mudenti(<a href="mailto:sm61647n@pace.edu">sm61647n@pace.edu</a>)</td>
     <td align="center" valign="center">
-
-    <td align="center" valign="center">
 <img src="https://github.com/htmw/tiny-coder/blob/main/images/naresh.jpg" width="250"><br>Naresh Babu Chinta(<a href="mailto:nc04076@pace.edu">nc04076@pace.edu</a>)</td>
   </tr>
   <tr>
