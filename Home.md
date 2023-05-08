@@ -1,4 +1,4 @@
-<h1 align="center">Promoting Healthy Eating and Balanced Diet with Re-Define Me</h1>
+<h1 align="center">Re-Define Me! Pace University Capstone Project</h1>
 <table border="0" cellspacing="0" cellpadding="0" role="table">
     <tbody><tr>
       <td align="center" valign="center">
