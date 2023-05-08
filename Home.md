@@ -26,16 +26,18 @@ We want to provide a digital health and wellness web application designed to hel
     <td align="center" valign="center">
 <img src="https://github.com/htmw/tiny-coder/blob/main/images/dharini.JPG" width="250"><br>Maanasa Dharini<br>Developer 1<br>(<a href="mailto:md77225@pace.edu">md77225@pace.edu</a>)</td>
     <td align="center" valign="center">
+<img src="https://github.com/htmw/tiny-coder/blob/main/images/naresh.jpg" width="270"><br>Naresh Babu Chinta<br>Q/A Tester<br>(<a href="mailto:nc04076@pace.edu">nc04076@pace.edu</a>)</td>
 <img src="https://github.com/htmw/tiny-coder/blob/main/images/sathwik.jpg" width="270"><br>Sathwik Mudenti<br>Developer 2<br>(<a href="mailto:sm61647n@pace.edu">sm61647n@pace.edu</a>)</td>
     <td align="center" valign="center">
+<img src="https://github.com/htmw/tiny-coder/blob/main/images/Brunda1.png" width="270"><br>Brundha Reddy<br>DBA<br>(<a href="mailto:Bs49506n@pace.edu">bs49506n@pace.edu</a>)</td>
 <img src="https://github.com/htmw/tiny-coder/blob/main/images/varun.jpg" width="300"><br>Varun Reddy<br>Developer 3<br>(<a href="mailto:vd18391n@pace.edu">vd18391n@pace.edu</a>)</td>
 
   </tr>
   <tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/tiny-coder/blob/main/images/naresh.jpg" width="270"><br>Naresh Babu Chinta<br>Q/A Tester<br>(<a href="mailto:nc04076@pace.edu">nc04076@pace.edu</a>)</td>
+<img src="https://github.com/htmw/tiny-coder/blob/main/images/sathwik.jpg" width="270"><br>Sathwik Mudenti<br>Developer 2<br>(<a href="mailto:sm61647n@pace.edu">sm61647n@pace.edu</a>)</td>
 <td align="center" valign="center">
-<img src="https://github.com/htmw/tiny-coder/blob/main/images/Brunda1.png" width="270"><br>Brundha Reddy<br>DBA<br>(<a href="mailto:Bs49506n@pace.edu">bs49506n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/tiny-coder/blob/main/images/varun.jpg" width="300"><br>Varun Reddy<br>Developer 3<br>(<a href="mailto:vd18391n@pace.edu">vd18391n@pace.edu</a>)</td>
 
 
   </tr>
