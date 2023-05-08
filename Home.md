@@ -35,7 +35,7 @@ We want to provide a digital health and wellness web application designed to hel
     <td align="center" valign="center">
 <img src="https://github.com/htmw/tiny-coder/blob/main/images/naresh.jpg" width="250"><br>Naresh Babu Chinta<br>Q/A Tester<br>(<a href="mailto:nc04076@pace.edu">nc04076@pace.edu</a>)</td>
 <td align="center" valign="center">
-<img src="https://github.com/htmw/tiny-coder/blob/main/images/Brunda.png" width="250"><br>Brundha Reddy<br>DBA<br>(<a href="mailto:Bs49506n@pace.edu">bs49506n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/tiny-coder/blob/main/images/Brunda.png" width="270"><br>Brundha Reddy<br>DBA<br>(<a href="mailto:Bs49506n@pace.edu">bs49506n@pace.edu</a>)</td>
 
 
   </tr>
