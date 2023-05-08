@@ -1,4 +1,4 @@
-<h1 align="left">Promoting Healthy Eating Habits with Re-Define Me</h1>
+<h1 align="center">Promoting Healthy Eating and Balanced Diet with Re-Define Me</h1>
 <table border="0" cellspacing="0" cellpadding="0" role="table">
     <tbody><tr>
       <td align="center" valign="center">
@@ -10,12 +10,12 @@
   </tbody>
 </table>
 
-<h1 align="left">Project description</h1>
+<h1 align="left">Project Description</h1>
 <p>
 We want to provide a digital health and wellness web application designed to help users shed the pounds and get active, Nutrition Tracker, Water Tracker, Workout and Weight Tracker. Operating from a freemium model, the platform offers users the opportunity to monitor and track their daily calorie intake, get personalized advice from a team of professionally qualified nutritionists and fitness experts and suggest proper diet flow to the user. Using deep learning techniques, we are trying to implement all these features into our application.
 </p>
 
-<h1 align="left">Problem statement</h1>
+<h1 align="left">Problem Statement</h1>
 <p>A health casual who doesn't particularly care about calorie counting needs a way to get a good idea of how (healthily?) they're eating, because the other food tracking apps are too labor-intensive to use regularly or focus too much on metrics.Food classification is a challenging problem due to the large number of food categories. Calorie estimation that helps in calculating number of calories in a recipe, food classification that brings out ingredients in a recipe, maintenance calories that help in calculating number of calories based on age, height and activity and recipe generation that helps us to create recipe from the set of inputs that we give are part of our project.
 </p>
 
@@ -77,7 +77,7 @@ We want to provide a digital health and wellness web application designed to hel
 
 
 
-<h1 align="left">Technologies and tools</h1>
+<h1 align="left">Tools and Technologies</h1>
 <table border="0" cellspacing="0" cellpadding="0" role="table">
   <tbody><tr>
     <td align="center" valign="center">
@@ -88,25 +88,25 @@ We want to provide a digital health and wellness web application designed to hel
   </tr>
 </tbody></table>
 <h2>Personas</h2>
-<br>  <a href="https://github.com/htmw/tiny-coder/blob/main/images/persona1.jpg">Persona1</a>
-<br>  <a href="https://github.com/htmw/tiny-coder/blob/main/images/persona2.jpg">Persona2</a>
-<br>  <a href="https://github.com/htmw/tiny-coder/blob/main/images/persona3.jpg">Persona3</a>
-<br>  <a href="https://github.com/htmw/tiny-coder/blob/main/images/persona4.jpg">Persona4</a>
+<br>  <a href="https://github.com/htmw/tiny-coder/blob/main/images/persona1.jpg">Persona 1</a>
+<br>  <a href="https://github.com/htmw/tiny-coder/blob/main/images/persona2.jpg">Persona 2</a>
+<br>  <a href="https://github.com/htmw/tiny-coder/blob/main/images/persona3.jpg">Persona 3</a>
+<br>  <a href="https://github.com/htmw/tiny-coder/blob/main/images/persona4.jpg">Persona 4</a>
 
-<h2>Technical paper<h2>
+<h2>Technical Paper<h2>
 <li>
 <a href="https://github.com/htmw/tiny-coder/blob/main/images/TEAM%202%20TECH%20PAPER%20(2).docx" rel="nofollow">Technical Paper</a>
 </li>
 
-<h2>video preview<h2>
+<h2>Video Preview<h2>
 <li>
-<a href="https://www.youtube.com/watch?v=-zRHcbVFYFY" rel="nofollow">video preview</a>
+<a href="https://www.youtube.com/watch?v=-zRHcbVFYFY" rel="nofollow">Video Preview</a>
 </li>
 
 
 
 
-<h2>CS691 - Fall 2022 Deliverables</h2>
+<h2>CS 691 - Fall 2022 Deliverables</h2>
 
 <p>Sprint 2 Presentation</p>
 <li>
@@ -116,12 +116,14 @@ We want to provide a digital health and wellness web application designed to hel
 </li>
 
 
+
 <p>Sprint 3 Presentation</p>
 <li>
 <a href="https://www.youtube.com/watch?v=MFcFboDFfes" rel="nofollow">Watch Deliverable 3 Presentation Video</a>
 <br><a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/projectdocs/sprint3.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br><a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/projectdocs/sprint3.pdf">Download Deliverable 3 Presentation Slides as Pdf</a>
 </li>
+
 
 
 <p>Sprint 4 Presentation</p>
@@ -141,12 +143,14 @@ We want to provide a digital health and wellness web application designed to hel
 <br> <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/projectdocs/Sprint5.pdf">Download Deliverable 5 Presentation Slides as PDF</a>
 </li>
 
+
 <p>Sprint 6 Presentation</p>
 <li>
 <a href="https://www.youtube.com/watch?v=VMtXZYCqecQ">Watch Deliverable 6 Presentation Video</a>
 <br> <a href="https://github.com/htmw/tiny-coder/blob/main/projectdocs/Sprint6.pptx">View Deliverable 6 Presentation Slides as Powerpoint</a>
 <br> <a id="user-content-raw-url" href="https://github.com/htmw/tiny-coder/blob/main/projectdocs/Sprint6.pdf">Download Deliverable 6 Presentation Slides as PDF</a>
 </li>
+
 
 
 <p>Sprint 7 Presentation</p>
