@@ -82,7 +82,7 @@ We want to provide a digital health and wellness web application designed to hel
 <table border="0" cellspacing="0" cellpadding="0" role="table">
   <tbody><tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/tiny-coder/blob/main/images/tech.png" width="480">
+<img src="https://github.com/htmw/tiny-coder/blob/main/images/tech.png" width="700">
     <td align="center" valign="center">
 
 
