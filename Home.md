@@ -96,7 +96,7 @@ We want to provide a digital health and wellness web application designed to hel
 
 <h2>Technical Paper<h2>
 <li>
-<a href="https://github.com/htmw/tiny-coder/blob/main/images/TEAM%202%20TECH%20PAPER%20(2).docx" rel="nofollow">Technical Paper</a>
+<a href="https://github.com/htmw/tiny-coder/blob/79ab0ea4c12c6415000c73a4135663a32bee8d6f/TEAM%202%20TECH%20PAPER.docx" rel="nofollow">Technical Paper</a>
 </li>
 
 <h2>Video Preview<h2>
