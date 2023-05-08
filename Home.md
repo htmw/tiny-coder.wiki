@@ -24,7 +24,7 @@ We want to provide a digital health and wellness web application designed to hel
 <table border="0" cellspacing="0" cellpadding="0" role="table">
   <tbody><tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/tiny-coder/blob/main/images/sathwik.jpg" width="250"><br>Sathwik Mudenti Developer 1(<a href="mailto:sm61647n@pace.edu">sm61647n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/tiny-coder/blob/main/images/sathwik.jpg" width="250"><br>Sathwik Mudenti Developer 2 (<a href="mailto:sm61647n@pace.edu">sm61647n@pace.edu</a>)</td>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/tiny-coder/blob/main/images/brunda.jpg" width="250"><br>Brundha Reddy(<a href="mailto:Bs49506n@pace.edu">Bs49506n@pace.edu</a>)</td>
     <td align="center" valign="center">
