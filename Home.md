@@ -48,7 +48,7 @@ We want to provide a digital health and wellness web application designed to hel
 <p>Promoting healthy eating and balanced diet is a web-application .Front end of the application is developed using React and backend of the application is developed using nodeJs and ExpressJs. MongoDb is used as database for this project.</p>
 
 
-<h1 align="left">Front End Design</h1>
+<h2 align="left">Front-End Design</h2>
 <table border="0" cellspacing="0" cellpadding="0" role="table">
   <tbody><tr>
     <td align="center" valign="center">
