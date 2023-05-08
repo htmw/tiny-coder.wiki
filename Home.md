@@ -1,3 +1,4 @@
+<h1 align="left">Promoting Healthy Eating Habits with Re-Define Me</h1>
 <table border="0" cellspacing="0" cellpadding="0" role="table">
     <tbody><tr>
       <td align="center" valign="center">
