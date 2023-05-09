@@ -106,7 +106,7 @@ We want to provide a digital health and wellness web application designed to hel
 
 <h2>Project video Demonstration<h2>
 <li>
-<a href="https://www.youtube.com/watch?v=PIY-HKusb1s"Project video Demonstration</a>
+<a href="https://www.youtube.com/watch?v=PIY-HKusb1s">Project video Demonstration</a>
 </li>
 
 
