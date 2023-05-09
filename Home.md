@@ -99,14 +99,14 @@ We want to provide a digital health and wellness web application designed to hel
 <a href="https://github.com/htmw/tiny-coder/blob/79ab0ea4c12c6415000c73a4135663a32bee8d6f/TEAM%202%20TECH%20PAPER.docx" rel="nofollow">Technical Paper</a>
 </li>
 
-<h2>Video Preview<h2>
+<h2>Demo video<h2>
 <li>
 <a href="https://www.youtube.com/watch?v=PIY-HKusb1s" rel="nofollow">Video Preview</a>
 </li>
 
-<h2>Presentation Video<h2>
+<h2>Project videoh2>
 <li>
-<a href="https://youtu.be/EgLXlHvH5xk">Video Preview</a>
+<a href="https://www.youtube.com/watch?v=PIY-HKusb1s">Video Preview</a>
 </li>
 
 
