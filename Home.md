@@ -101,7 +101,7 @@ We want to provide a digital health and wellness web application designed to hel
 
 <h2>Video Preview<h2>
 <li>
-<a href="https://www.youtube.com/watch?v=-zRHcbVFYFY" rel="nofollow">Video Preview</a>
+<a href="https://www.youtube.com/watch?v=PIY-HKusb1s" rel="nofollow">Video Preview</a>
 </li>
 
 <h2>Presentation Video<h2>
